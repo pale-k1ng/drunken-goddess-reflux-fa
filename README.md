@@ -1,6 +1,7 @@
 # Drunken Goddess Reflux — Persian (فارسی) Localization
 
 باری فارسی [اینجا](README-FA.md) کلیگ کنبد
+
 An unofficial Persian/Farsi localization for **Drunken Goddess Reflux**.
 
 This project aims to make the game more accessible to Persian-speaking players, with translated in-game text and right-to-left Persian text support.
