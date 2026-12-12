@@ -1,6 +1,6 @@
 # Drunken Goddess Reflux — Persian (فارسی) Localization
 
-فارسی README-FA.md 
+فارسی [Click here to open the Persian README](README_FA.md) 
 
 An unofficial Persian/Farsi localization for **Drunken Goddess Reflux**.
 
