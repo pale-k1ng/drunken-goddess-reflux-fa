@@ -16,5 +16,5 @@ path:\to\game\PUKEY_GODDESS_SHOT_TRICK\Content\Paks
 خوش بگذرد!
 
 # The MIT License applies only to my own work in this repository.
-Vazirmatn is licensed under the SIL OFL 1.1 (see OFL.txt).
-Game assets and original text belong to their respective owners.
+# Vazirmatn is licensed under the SIL OFL 1.1 (see OFL.txt).
+# Game assets and original text belong to their respective owners.
